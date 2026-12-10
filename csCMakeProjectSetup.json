@@ -1,8 +1,8 @@
 {
     "version": 10,
-    "$comment": "csCMake presets, sibling layout (presets/layout/sibling.json), plus the values of this library: no tests (they need Python and build extension modules); the package is the headers, the sources and nanobind-config.cmake, compiled by the consumer",
+    "$comment": "csCMake presets, src layout (presets/layout/src.json), plus the values of this library: no tests (they need Python and build extension modules); the package is the headers, the sources and nanobind-config.cmake, compiled by the consumer",
     "include": [
-        "${sourceParentDir}/csCMake/presets/csCMakeProjectSetup.json"
+        "${sourceParentDir}/../csCMake/presets/csCMakeProjectSetup.json"
     ],
     "configurePresets": [
         {
@@ -10,7 +10,7 @@
             "hidden": true,
             "inherits": "cscmake-common-project-setup",
             "environment": {
-                "CSCMAKE_WORKSPACE_ROOT": "${sourceParentDir}",
+                "CSCMAKE_WORKSPACE_ROOT": "${sourceParentDir}/..",
                 "CSCMAKE_ROOT": "$env{CSCMAKE_WORKSPACE_ROOT}/csCMake",
                 "CSCMAKE_BUILD_SUB_DIR": "$env{CSCMAKE_CSV1_SUB_DIR}"
             },
